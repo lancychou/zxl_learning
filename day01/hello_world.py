@@ -1,1 +1,4 @@
-print("Hello AI engineer!")
+my = "i love you"
+print(my.title())
+print(my.upper())
+print(my.lower()) 
